@@ -1,5 +1,10 @@
 Welcome to the wot-battle-results-parser wiki!
 
+# General Statistics
+| Version | Completed | Unimplemented | Errors |
+|---------|-----------|---------------|--------|
+
+
 # Event Coverage
 | Event | Coverage | Notes |
 |-------|----------|-------|
